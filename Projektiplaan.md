@@ -14,7 +14,7 @@ Väga konkreetset rollide jaotust tiimis ei ole. Otsest juhti pole. Projekt tule
 
 # Ajakava
 
-### Etapp 1 (8p)
+### Etapp 1 (9p)
 * Koodirepositoorium (1p)
 * Prototüüp (3p)
 * Projektiplaan (5p)
@@ -53,7 +53,7 @@ Väga konkreetset rollide jaotust tiimis ei ole. Otsest juhti pole. Projekt tule
 ### Etapp 7 (0p)
 * Kõik tehtud (0p)
 
-Võtete eest punktid kokku: 82.6p
+Võtete eest punktid kokku: 83.6p
 
-Plaanitavad punktid kokku: 82.6p (võtted) + 5p (funktsionaalsus) + 70p (jooksvalt kontrollitavad) = 157.6p
+Plaanitavad punktid kokku: 83.6p (võtted) + 5p (funktsionaalsus) + 70p (jooksvalt kontrollitavad) = 158.6p
 
