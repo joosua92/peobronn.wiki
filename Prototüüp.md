@@ -2,7 +2,7 @@ Avaleht
 
 Avalehel on lühitutvustus asutusest, mida seal teha saab ja pakutavad teenused koos kirjeldustega.
 
-![](https://imgur.com/GQqIpLO)
+![](https://imgur.com/a/SQxlT)
 
 
 Hinnakiri
