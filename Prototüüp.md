@@ -2,22 +2,22 @@ Avaleht
 
 Avalehel on lühitutvustus asutusest, mida seal teha saab ja pakutavad teenused koos kirjeldustega.
 
-![](https://imgur.com/a/SQxlT)
+![](https://imgur.com/GQqIpLO)
 
 
 Hinnakiri
 
 Hinnakirja leheküljel on olemas informatsioon, kui palju mingi pakutav teenus maksab.
 
-![](https://imgur.com/a/RRvJw)
+![](https://imgur.com/WDc5sHo)
 
 Korduma kippuvad küsimused. 
 
-![](https://imgur.com/a/4ntIc)
+![](https://imgur.com/50c5YPp)
 
 
 Broneerimislehekülg
 
 Võimalus valida endale vaba aeg kalendrist ja see ära broneerida. Lisaks maksta broneeringu eest.
 
-![](https://imgur.com/a/nzNRo)
+![](https://imgur.com/8mSWebd)
