@@ -1,24 +1,23 @@
 Avaleht
 
-Avalehel on lühitutvustus asutusest, mida seal teha saab ja pakutavad teenused.
+Avalehel on lühitutvustus asutusest, mida seal teha saab ja pakutavad teenused koos kirjeldustega.
 
-![](https://i.imgur.com/iM1F3kq.png)
+![](https://imgur.com/a/SQxlT)
 
 
 Hinnakiri
 
-Hinnakirja leheküljel on olemas informatsioon, selle kohta palju asjad maksavad.
+Hinnakirja leheküljel on olemas informatsioon, kui palju mingi pakutav teenus maksab.
 
-![](https://i.imgur.com/DhMxDAj.png)
+![](https://imgur.com/a/RRvJw)
+
+Korduma kippuvad küsimused. 
+
+![](https://imgur.com/a/4ntIc)
 
 
-Korduma kippuvad küsimused
+Broneerimislehekülg
 
-![](https://i.imgur.com/8YY5RTv.png)
+Võimalus valida endale vaba aeg kalendrist ja see ära broneerida. Lisaks maksta broneeringu eest.
 
-
-Broneerimis lehekülg
-
-Põhiliselt peaks peo broneerimis lehekülg, sellega sarnane olema külastaja jaoks, kujundust vaja muuta, et ta vastaks ülejäänud lehekülje sinise ja musta stiiliga, aga see on põhi template, mille järgi me saame orjenteeruda.
-
-![](https://i.imgur.com/VStyLta.png)
+![](https://imgur.com/a/nzNRo)
