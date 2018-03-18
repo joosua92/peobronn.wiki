@@ -1,9 +1,5 @@
 Welcome to the peobronn wiki!
 
-Tiimiliikmed:
+Tiimiliikmed: Ergo Nigola, Joosua Adler, Anti Jalonen
 
-Ergo Nigola
-
-Joosua Adler
-
-Anti Jalonen
+Testkeskkond: http://mangumaailm.000webhostapp.com/
