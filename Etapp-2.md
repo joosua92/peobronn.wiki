@@ -1,0 +1,1 @@
+Rakenduse ülesseadmine testkeskkonda (5p)
