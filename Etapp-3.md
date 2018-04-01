@@ -10,7 +10,12 @@ Sellel etapil teostatud võtted:
 * Automaatteavitus (1p)
   * Registreerimise järel saadetakse e-mail.
 * Faililaadimisvorm (1p)
-  * Kasutaja saab profiilipildi üles laadida
+  * Kasutaja saab profiilipildi üles laadida.
 * Autentimine (Google) (3p)
-  * Läbi Google sisse logimine
-*
+  * Läbi Google sisse logimine.
+* AJAX kasutamine (3p)
+  * Näiteks registreerimisel.
+* Autoriseerimine (3p)
+  * Ainult meldinud saavad ligi broneerimisele ja profiililehele.
+* Külastajate statistika kogumine (6p)
+  * Footeris link, näidatakse veebilehitsejat, riiki ja kellaaega.
