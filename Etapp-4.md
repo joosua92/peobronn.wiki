@@ -10,4 +10,8 @@ Sellel etapil teostatud võtted:
   * On kõige paremini nähtav Broneerimise lehe puhul
 * CDN failide test (1p)
 * Andmete surumine (3p)
-  * Kui üks 
+  * Kui üks kasutaja tühistab oma broneeringu, siis kõiki teisi lehel olijaid teavitatakse sellest.
+* Veebilehe sisu esitamine kaardil (3p)
+  * Kontakti lehel
+* Mitmekeelne kasutajaliides (3p)
+* Otsingumootoritele optimeerimine (3p)
