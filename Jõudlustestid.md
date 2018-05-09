@@ -9,11 +9,8 @@ Jõudlustestide tegemiseks kasutasime Apache JMeterit. Testimiseks loodi korraga
 
 ### Analüüs
 
-Testimise käigus ühtegi viga ei tekkinud. Kõige enam tunduvad aega võtvad leheküljed mis vajavade suhtlemist andmebaasiga või sessiooni kontrollimist enne lehe laadimist. Vastuse saamise kiiruse graafik oli üsna kirju kuna erinevaid päringuid on üsna palju. Mida aga sealt sai välja lugede oli et testimise käigus (kokku umbes pool tundi) toimus neli suuremat aeglustust. Sellest tulenevalt olid ka paljude päringute maksimaalsed vastuse ajad vaid veidi alla kümne sekundi.
+Testimise käigus ühtegi viga ei tekkinud. Kõige enam tunduvad aega võtvad leheküljed mis vajavade suhtlemist andmebaasiga või sessiooni kontrollimist enne lehe laadimist. Vastuse saamise kiiruse graafik oli üsna kirju, kuna erinevaid päringuid on üsna palju. Mida aga sealt sai välja lugede oli, et testimise käigus (kokku umbes pool tundi) toimus neli suuremat aeglustust serveri töös. Sellest tulenevalt olid ka paljude päringute maksimaalsed vastuse ajad vaid veidi alla kümne sekundi.
 
-Kõige suurem fail mille laadimist testiti oli kontakti leht, samas 
+Kõige suurem fail mille laadimist testiti oli kontakti leht, samas sai see laetud üsna kiiresti. Seda ilmselt sellepärast, et suure osa lehest moodustab SVG fail (mis on XML põhine keel), mis kirjutatakse otse HTML-i sisse. Seega on lehekülje lähtekood suur, aga samas kiirelt koostatav.
 
-
-- kontakt SVG
-- mängud ei lae pilte, aga andmebaas (+ dünaamiline koodi gen)
-- 
+Praktikas on kõige aeglasemalt laadiv leht kindlasti mängude leht, kuna seal on hulga suuri pilte, mille laadimine võtab aega. Jõudlustestide käigus aga ei laetud pilte, mistõttu laaditi leht üsna kiirelt.
