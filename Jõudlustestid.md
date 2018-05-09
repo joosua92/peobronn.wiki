@@ -9,12 +9,11 @@ Jõudlustestide tegemiseks kasutasime Apache JMeterit. Testimiseks loodi korraga
 
 ### Analüüs
 
-Testimise käigus ühtegi viga ei tekkinud. 
+Testimise käigus ühtegi viga ei tekkinud. Kõige enam tunduvad aega võtvad leheküljed mis vajavade suhtlemist andmebaasiga või sessiooni kontrollimist enne lehe laadimist. Vastuse saamise kiiruse graafik oli üsna kirju kuna erinevaid päringuid on üsna palju. Mida aga sealt sai välja lugede oli et testimise käigus (kokku umbes pool tundi) toimus neli suuremat aeglustust. Sellest tulenevalt olid ka paljude päringute maksimaalsed vastuse ajad vaid veidi alla kümne sekundi.
 
-- Vigu ei tekkinud
-- Mõned suuremad
-- Spikeid
+Kõige suurem fail mille laadimist testiti oli kontakti leht, samas 
+
+
 - kontakt SVG
-- andmebaasiga ühendus
 - mängud ei lae pilte, aga andmebaas (+ dünaamiline koodi gen)
 - 
