@@ -5,6 +5,7 @@ Jõudlustestide tegemiseks kasutasime Apache JMeterit. Testimiseks loodi korraga
 ### Tulemused
 
 ![Jõudlustesti tulemused](https://i.imgur.com/BFtIuz2.png)
+[Suuremalt](https://i.imgur.com/BFtIuz2.png)
 
 ### Analüüs
 
