@@ -6,7 +6,7 @@
 
 ## Optimeeringud
 
-Teostatud optimeeringud:
+### Teostatud optimeeringud:
 * Vähem olulised JavaScript ja CSS failid laetakse viimastena, mitte kohe alguse
   * HTML laetakse nüüd kordades kiiremini
 * Failidele aegumise perioodid
@@ -16,9 +16,9 @@ Teostatud optimeeringud:
 * CSS minimiseeritud
   * Failide suurus kahanes ~25%
 * Piltide suurust vähendatud ja pakitud
-  *
+  * Galerii piltide suurus kahanes PNG'de puhul keskmiselt 65%, JPEG puhul keskmiselt 35%
 
-Tegemata optimeeringud:
+### Tegemata optimeeringud:
 * Bootstrap ja enda CSS failid laetaks endiselt alguses
   * Selleks et lehekülge ei näidatakse alguses ebakorrektselt
 * _Reduce server response time_
