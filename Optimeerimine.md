@@ -6,6 +6,25 @@
 
 ## Optimeeringud
 
+Teostatud optimeeringud:
+* Vähem olulised JavaScript ja CSS failid laetakse viimastena, mitte kohe alguse
+  * HTML laetakse nüüd kordades kiiremini
+* Failidele aegumise perioodid
+  * Paljud failid laetakse ketta puhvrilt - nende laadimisele ei kulu üldse võrgu resursse
+* JavaScript minimiseeritud
+  * Failide suurus kahanes ~25%
+* CSS minimiseeritud
+  * Failide suurus kahanes ~25%
+* Piltide suurust vähendatud ja pakitud
+  *
+
+Tegemata optimeeringud:
+* Bootstrap ja enda CSS failid laetaks endiselt alguses
+  * Selleks et lehekülge ei näidatakse alguses ebakorrektselt
+* _Reduce server response time_
+  * Oleneb põhiliselt 000webhostist
+* _Leverage browser caching_
+  *  Enda failidele tehtud, aga Google välised failid põhjustavad seda
 
 
 ## Näitajad pärast optimeerimist
