@@ -6,6 +6,7 @@ Etapid:
 * [Etapp 3](https://github.com/joosua92/peobronn/wiki/Etapp-3)
 * [Etapp 4](https://github.com/joosua92/peobronn/wiki/Etapp-4)
 * [Etapp 5](https://github.com/joosua92/peobronn/wiki/Etapp-5)
+* [Etapp 6](https://github.com/joosua92/peobronn/wiki/Etapp-6)
 
 Tiimiliikmed: Ergo Nigola, Joosua Adler, Anti Jalonen
 
