@@ -7,7 +7,7 @@ Siin välja toodud avalehe näitajad, aga enamustel lehtedel on need samad.
 ![Google Desktop Before](https://i.imgur.com/J6EVHRu.png)
 ![Google Mobile Before](https://i.imgur.com/LPEjhye.png)
 
-**Pingdom failide kohta** (pollimise pärast on ajaskaala lai)
+**Pingdom failide osa** (pollimise pärast on ajaskaala lai)
 
 ![Pingdom Files Before](https://i.imgur.com/tLS4Ix9.png)
 
@@ -41,6 +41,6 @@ Siin välja toodud avalehe näitajad, aga enamustel lehtedel on need samad.
 ![Google Desktop After](https://i.imgur.com/WjOW9xu.png)
 ![Google Mobile After](https://i.imgur.com/KF4bTZv.png)
 
-**Pingdom failide kohta**
+**Pingdom failide osa**
 
 ![Pingdom Files After](https://i.imgur.com/7n4hNmB.png)
