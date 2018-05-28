@@ -1,1 +1,1 @@
-x
+Viimasel etapil ei teostatud ühtegi võtet.
